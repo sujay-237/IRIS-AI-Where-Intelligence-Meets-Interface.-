@@ -1,0 +1,9 @@
+node_modules
+out
+build
+.env
+*.log
+.DS_Store
+eng.traineddata
+dist
+tmp-electron-extract

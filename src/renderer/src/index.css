@@ -1,0 +1,193 @@
+@import 'tailwindcss';
+
+/* ============================================================
+   IRIS AI - S.H.I.E.L.D. OS Neon Cyan Theme
+   Deep metallic blacks, cyan accents, white highlights
+============================================================ */
+
+@theme {
+  --color-iris-bg: #050508;
+  --color-iris-surface: #090c14;
+  --color-iris-surface-2: #101524;
+  --color-iris-border: #1f2a44;
+  --color-iris-text: #e0f2fe;
+  --color-iris-muted: #7dd3fc;
+  --color-iris-primary: #00e5ff;
+  --color-iris-primary-dim: #0099cc;
+  --color-iris-accent: #ffffff;
+  --color-iris-warn: #facc15;
+  --color-iris-error: #ff5577;
+  --color-iris-gemini: #4285f4;
+  --color-iris-groq: #f55036;
+  --color-iris-ollama: #facc15;
+
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace;
+  --font-display: 'Inter', system-ui, sans-serif;
+
+  --animate-pulse-cyan: pulse-cyan 3s ease-in-out infinite;
+  --animate-rotate-slow: rotate-slow 20s linear infinite;
+  --animate-rotate-slow-reverse: rotate-slow-reverse 25s linear infinite;
+  --animate-rotate-fast: rotate-slow 5s linear infinite;
+  --animate-shimmer: shimmer 2.2s linear infinite;
+  --animate-scanline: scanline 4s linear infinite;
+}
+
+@keyframes pulse-cyan {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(0, 229, 255, 0.4), inset 0 0 12px rgba(0, 229, 255, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 16px rgba(0, 229, 255, 0.8), inset 0 0 24px rgba(0, 229, 255, 0.4);
+  }
+}
+
+@keyframes rotate-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes rotate-slow-reverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes slow-drift {
+  0% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(5px, -5px) scale(1.02); }
+  66% { transform: translate(-5px, 5px) scale(0.98); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+.ambient-drift {
+  animation: slow-drift 15s ease-in-out infinite;
+}
+
+/* ============================================================
+   Base styles
+============================================================ */
+
+* {
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background: var(--color-iris-bg);
+  background-image: 
+    radial-gradient(circle at center, #0a1122 0%, #020305 100%),
+    repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0, 229, 255, 0.02) 2px, rgba(0, 229, 255, 0.02) 4px);
+  color: var(--color-iris-text);
+  font-family: var(--font-display);
+  font-size: 14px;
+  user-select: none;
+}
+
+input,
+textarea {
+  user-select: text;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 229, 255, 0.3);
+  border-radius: 0;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 229, 255, 0.6);
+}
+
+/* ============================================================
+   Utility classes
+============================================================ */
+
+.hud-panel {
+  background: rgba(4, 9, 17, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  box-shadow: inset 0 0 20px rgba(0, 229, 255, 0.05);
+  position: relative;
+}
+
+.hud-panel::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 10px; height: 10px;
+  border-top: 2px solid var(--color-iris-primary);
+  border-left: 2px solid var(--color-iris-primary);
+}
+.hud-panel::after {
+  content: '';
+  position: absolute;
+  bottom: 0; right: 0;
+  width: 10px; height: 10px;
+  border-bottom: 2px solid var(--color-iris-primary);
+  border-right: 2px solid var(--color-iris-primary);
+}
+
+.hud-angled-button {
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  background: linear-gradient(90deg, rgba(0, 229, 255, 0.1) 0%, rgba(0, 229, 255, 0.02) 100%);
+  border-left: 3px solid var(--color-iris-primary);
+  transition: all 0.2s ease;
+}
+.hud-angled-button:hover {
+  background: linear-gradient(90deg, rgba(0, 229, 255, 0.3) 0%, rgba(0, 229, 255, 0.1) 100%);
+  box-shadow: 0 0 15px rgba(0, 229, 255, 0.4);
+}
+
+.iris-glow {
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.35), inset 0 0 8px rgba(0, 229, 255, 0.08);
+}
+
+.iris-text-glow {
+  text-shadow: 0 0 8px rgba(0, 229, 255, 0.8), 0 0 15px rgba(0, 229, 255, 0.4);
+}
+
+button {
+  cursor: pointer;
+  outline: none;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+}
+
+.drag-region {
+  -webkit-app-region: drag;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
+
+::selection {
+  background: rgba(0, 229, 255, 0.4);
+  color: #fff;
+}
+
