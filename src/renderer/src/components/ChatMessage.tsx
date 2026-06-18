@@ -62,7 +62,7 @@ export function ChatMessageView({ message, isStreaming, streamText }: ChatMessag
           fontWeight: 700,
         }}
       >
-        {isUser ? 'YOU' : isTool ? '⚙' : 'IRIS'}
+        {isUser ? 'YOU' : isTool ? '⚙' : 'ZENO'}
       </motion.div>
 
       {/* Content */}
@@ -76,7 +76,7 @@ export function ChatMessageView({ message, isStreaming, streamText }: ChatMessag
               letterSpacing: 0.5,
             }}
           >
-            {isUser ? 'You' : isTool ? message.toolName || 'Tool' : 'IRIS'}
+            {isUser ? 'You' : isTool ? message.toolName || 'Tool' : 'ZENO'}
           </span>
           <span style={{ fontSize: 10, color: '#6b7a99' }}>{formatTime(message.timestamp)}</span>
         </div>

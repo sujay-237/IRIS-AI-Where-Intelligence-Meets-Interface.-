@@ -145,7 +145,7 @@ export function CommandBar() {
           value={text}
           onChange={(e) => setText(e.target.value)}
           onKeyDown={handleKey}
-          placeholder={isProcessing ? 'IRIS is thinking...' : 'Ask IRIS anything or give a command...'}
+          placeholder={isProcessing ? 'ZENO is thinking...' : 'Ask ZENO anything or give a command...'}
           rows={1}
           disabled={isProcessing}
           style={{
@@ -285,7 +285,7 @@ export function CommandBar() {
         <span>
           <kbd style={kbdStyle}>Enter</kbd> send · <kbd style={kbdStyle}>↑↓</kbd> history
         </span>
-        <span>IRIS · v1.0</span>
+        <span>ZENO · v1.0</span>
       </div>
     </motion.div>
   );

@@ -1,6 +1,6 @@
-# IRIS AI — Setup & Installation Guide
+# Zeno AI — Setup & Installation Guide
 
-Follow these instructions to configure, build, and run IRIS AI on your local machine.
+Follow these instructions to configure, build, and run Zeno AI on your local machine.
 
 ## Prerequisites
 Before you begin, ensure you have the following installed on your system:
@@ -15,8 +15,8 @@ Before you begin, ensure you have the following installed on your system:
 Clone the repository and install the required dependencies. The initial installation may take a few minutes as it compiles native dependencies for LanceDB and screenshot tools.
 
 ```bash
-git clone https://github.com/sujay-237/IRIS-AI-Where-Intelligence-Meets-Interface.-.git
-cd "IRIS-AI-Where-Intelligence-Meets-Interface.-"
+git clone https://github.com/sujay-237/Zeno-AI-Powered-by-Curiosity-Driven-by-Infinity.git
+cd "Zeno-AI-Powered-by-Curiosity-Driven-by-Infinity"
 npm install
 ```
 
@@ -75,7 +75,7 @@ To enable IRIS to physically "see" and read text on your screen, you need the Te
 
 ## 6. Building the Executable
 
-To compile IRIS AI into a standalone installer for Windows:
+To compile Zeno AI into a standalone installer for Windows:
 
 ```bash
 npm run build:win

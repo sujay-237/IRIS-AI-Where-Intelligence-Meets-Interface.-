@@ -1,8 +1,8 @@
-# IRIS AI — Where Intelligence Meets Interface. 🤖⚡
+# Zeno AI — Where Intelligence Meets Interface. 🤖⚡
 
-![IRIS AI Showcase](https://img.shields.io/badge/Status-Active-00ff88?style=for-the-badge) ![Electron](https://img.shields.io/badge/Electron-31.7.7-191970?style=for-the-badge&logo=Electron) ![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=React) ![TypeScript](https://img.shields.io/badge/TypeScript-5.5-3178C6?style=for-the-badge&logo=TypeScript)
+![Zeno AI Showcase](https://img.shields.io/badge/Status-Active-00ff88?style=for-the-badge) ![Electron](https://img.shields.io/badge/Electron-31.7.7-191970?style=for-the-badge&logo=Electron) ![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=React) ![TypeScript](https://img.shields.io/badge/TypeScript-5.5-3178C6?style=for-the-badge&logo=TypeScript)
 
-**IRIS AI** is a cutting-edge, high-performance desktop assistant built to seamlessly bridge the gap between artificial intelligence and your local operating system. It features a stunning, cinematic UX inspired by state-of-the-art sci-fi interfaces and operates securely on your local machine.
+**Zeno AI** is a cutting-edge, high-performance desktop assistant built to seamlessly bridge the gap between artificial intelligence and your local operating system. It features a stunning, cinematic UX inspired by state-of-the-art sci-fi interfaces and operates securely on your local machine.
 
 ---
 

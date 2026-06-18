@@ -256,7 +256,7 @@ export function ShieldDesktop() {
           &gt; External connections: SECURE<br/>
           &gt; Repulsor systems: OFFLINE<br/>
           &gt; Jarvis protocol: INACTIVE<br/>
-          &gt; IRIS AI Neural Net: ONLINE<br/>
+          &gt; ZENO AI Neural Net: ONLINE<br/>
           &gt; Warning: Unknown signature detected.<br/>
           &gt; Adjusting orbital satellites...
         </div>

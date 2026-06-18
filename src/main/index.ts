@@ -28,10 +28,10 @@ async function createTray(): Promise<void> {
     tray = new Tray(nativeImage.createEmpty());
   }
 
-  tray.setToolTip('IRIS AI');
+  tray.setToolTip('ZENO AI');
   const menu = Menu.buildFromTemplate([
-    { label: 'Show IRIS', click: () => windowManager?.show() },
-    { label: 'Hide IRIS', click: () => windowManager?.hide() },
+    { label: 'Show ZENO', click: () => windowManager?.show() },
+    { label: 'Hide ZENO', click: () => windowManager?.hide() },
     { type: 'separator' },
     {
       label: 'Quit',

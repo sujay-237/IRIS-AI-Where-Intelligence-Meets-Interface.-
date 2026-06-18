@@ -1,7 +1,7 @@
 {
-  "name": "iris-ai",
+  "name": "zeno-ai",
   "version": "1.0.0",
-  "description": "IRIS AI - Desktop AI Assistant powered by Gemini 2.5 Pro, Groq, or Ollama",
+  "description": "Zeno AI - Desktop AI Assistant powered by Gemini 2.5 Pro, Groq, or Ollama",
   "main": "out/main/index.js",
   "author": "Sujay",
   "license": "MIT",

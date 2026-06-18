@@ -77,7 +77,7 @@ export function MemoryPage() {
           MEMORY CORE
         </h1>
         <p style={{ color: '#6b7a99', fontSize: 12, letterSpacing: 2, margin: '4px 0 24px' }}>
-          FACTS YOU HAVE TAUGHT IRIS TO REMEMBER
+          FACTS YOU HAVE TAUGHT ZENO TO REMEMBER
         </p>
 
         {/* Search */}
@@ -152,7 +152,7 @@ export function MemoryPage() {
             <EmptyState
               icon="🧠"
               title="No memories yet"
-              text="Ask IRIS to remember something. Try: 'Remember that I prefer dark mode.'"
+              text="Ask ZENO to remember something. Try: 'Remember that I prefer dark mode.'"
             />
           ) : (
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: 12 }}>
@@ -200,7 +200,7 @@ export function MemoryPage() {
             <EmptyState
               icon="📝"
               title="No notes yet"
-              text="Ask IRIS to save a note. Try: 'Save a note: Meeting tomorrow at 3pm'."
+              text="Ask ZENO to save a note. Try: 'Save a note: Meeting tomorrow at 3pm'."
             />
           ) : (
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>

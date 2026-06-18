@@ -1,5 +1,5 @@
-appId: com.irisai.app
-productName: IRIS AI
+appId: com.zenoai.app
+productName: ZENO AI
 directories:
   output: build
   buildResources: resources

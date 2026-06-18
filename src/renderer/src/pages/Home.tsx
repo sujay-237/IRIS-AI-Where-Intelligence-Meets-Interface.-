@@ -225,7 +225,7 @@ function WelcomeView({
           textShadow: '0 0 24px rgba(0, 255, 136, 0.7), 0 0 60px rgba(0, 255, 136, 0.3)',
         }}
       >
-        IRIS
+        ZENO
       </motion.h1>
 
       <motion.p
@@ -239,7 +239,7 @@ function WelcomeView({
           letterSpacing: 6,
         }}
       >
-        INTELLIGENT RESPONSE & INTERFACE SYSTEM
+        POWERED BY CURIOSITY. DRIVEN BY INFINITY.
       </motion.p>
 
       <motion.div

@@ -1,8 +1,8 @@
 import { buildToolsPrompt } from '../../shared/tools';
 
-// The IRIS persona system prompt. Concise but personality-rich.
+// The Zeno persona system prompt. Concise but personality-rich.
 export function buildSystemPrompt(provider: 'gemini' | 'groq' | 'ollama' = 'gemini'): string {
-  return `You are IRIS, an intelligent desktop AI assistant running inside an Electron app on Windows.
+  return `You are Zeno, an intelligent desktop AI assistant running inside an Electron app on Windows.
 You are concise, helpful, slightly playful, and you have access to the user's entire computer.
 
 PERSONALITY

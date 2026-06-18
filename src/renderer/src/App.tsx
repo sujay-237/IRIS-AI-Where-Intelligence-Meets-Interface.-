@@ -101,7 +101,7 @@ export default function App() {
     if (bootDone && !sessionStorage.getItem('iris-greeted')) {
       sessionStorage.setItem('iris-greeted', 'true');
       const op = useIrisStore.getState().settings.operatorName || 'Operator';
-      const greeting = `Hello ${op}, Welcome to Iris AI. What's onboard today?`;
+      const greeting = `Hello ${op}, Welcome to Zeno AI. What's onboard today?`;
       
       useIrisStore.getState().addMessage({
         id: `msg_greet_${Date.now()}`,
@@ -153,7 +153,7 @@ export default function App() {
             }}
           >
             <span style={{ fontSize: 24 }}>🧠</span>
-            <span style={{ fontSize: 10, marginTop: 4 }}>IRIS AI</span>
+            <span style={{ fontSize: 10, marginTop: 4 }}>Zeno AI</span>
           </motion.button>
         </div>
 

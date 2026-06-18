@@ -112,7 +112,7 @@ export function SettingsPage() {
           SETTINGS
         </h1>
         <p style={{ color: '#6b7a99', fontSize: 12, letterSpacing: 2, margin: '4px 0 32px' }}>
-          CONFIGURE YOUR IRIS NEURAL OS
+          CONFIGURE YOUR ZENO NEURAL OS
         </p>
 
         {/* AI PROVIDER SECTION */}
@@ -373,7 +373,7 @@ export function SettingsPage() {
         {/* ABOUT */}
         <Card title="About" icon="ℹ️">
           <div style={{ fontSize: 13, color: '#e6edf3', marginBottom: 6 }}>
-            IRIS AI v1.0.0
+            ZENO AI v1.0.0
           </div>
           <p style={descStyle}>
             Intelligent Response & Interface System. Your desktop AI powered by Gemini 2.5 Pro,
@@ -381,10 +381,10 @@ export function SettingsPage() {
           </p>
           <div style={{ marginTop: 12, display: 'flex', gap: 10, flexWrap: 'wrap' }}>
             <a
-              href="https://github.com/sujay-237/IRIS-AI-Where-Intelligence-Meets-Interface.-"
+              href="https://github.com/sujay-237/Zeno-AI-Powered-by-Curiosity-Driven-by-Infinity"
               onClick={(e) => {
                 e.preventDefault();
-                window.electron.invoke('open-url', { url: 'https://github.com/sujay-237/IRIS-AI-Where-Intelligence-Meets-Interface.-' });
+                window.electron.invoke('open-url', { url: 'https://github.com/sujay-237/Zeno-AI-Powered-by-Curiosity-Driven-by-Infinity' });
               }}
               style={linkStyle}
             >
@@ -408,7 +408,7 @@ export function SettingsPage() {
         </Card>
 
         <div style={{ textAlign: 'center', padding: '32px 0', color: '#6b7a99', fontSize: 10, letterSpacing: 2 }}>
-          IRIS AI · BUILT WITH CLAUDE & GEMINI · JUNE 2026
+          ZENO AI · BUILT WITH CLAUDE & GEMINI · JUNE 2026
         </div>
       </motion.div>
 

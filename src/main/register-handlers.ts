@@ -22,5 +22,5 @@ export function registerAllHandlers(mainWindow: BrowserWindow): void {
 
   // Safety: log if any handler throws
   ipcMain.on('error', (e) => console.error('IPC error:', e));
-  console.log('[IRIS] All IPC handlers registered. App ready at', new Date().toISOString());
+  console.log('[ZENO] All IPC handlers registered. App ready at', new Date().toISOString());
 }
