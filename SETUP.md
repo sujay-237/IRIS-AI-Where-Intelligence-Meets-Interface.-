@@ -24,7 +24,7 @@ npm install
 
 ## 2. API Key Configuration (Free)
 
-IRIS is incredibly powerful but requires an API key to communicate with the AI models. **No credit card is required for any of these.**
+Zeno is incredibly powerful but requires an API key to communicate with the AI models. **No credit card is required for any of these.**
 
 1. **Gemini 2.5 Pro/Flash** (Primary & Voice Control)
    - Go to [Google AI Studio](https://aistudio.google.com)
@@ -35,7 +35,7 @@ IRIS is incredibly powerful but requires an API key to communicate with the AI m
 3. *(Optional)* **Tavily** (For Deep Web Research tool)
    - Go to [Tavily](https://tavily.com) and sign up for a free search API key.
 
-*Note: You do **not** need to put these keys in a `.env` file. You can paste them directly into the IRIS UI once the app is running!*
+*Note: You do **not** need to put these keys in a `.env` file. You can paste them directly into the Zeno UI once the app is running!*
 
 ---
 
@@ -47,7 +47,7 @@ To start the application in development mode with hot-reloading:
 npm run dev
 ```
 
-1. Once IRIS boots up, click the **Settings** (cog icon) in the sidebar.
+1. Once Zeno boots up, click the **Settings** (cog icon) in the sidebar.
 2. Paste your API keys into the respective fields.
 3. **Your settings auto-save instantly!**
 
@@ -55,19 +55,19 @@ npm run dev
 
 ## 4. Offline Mode via Ollama (Optional)
 
-If you want to run IRIS completely offline without an internet connection:
+If you want to run Zeno completely offline without an internet connection:
 1. Download and install [Ollama](https://ollama.com).
 2. Open your terminal and pull a model (e.g., Llama 3.2):
    ```bash
    ollama pull llama3.2
    ```
-3. Inside IRIS Settings, toggle **Ollama Offline Mode** ON.
+3. Inside Zeno Settings, toggle **Ollama Offline Mode** ON.
 
 ---
 
 ## 5. Visual OCR Setup (Optional)
 
-To enable IRIS to physically "see" and read text on your screen, you need the Tesseract language data.
+To enable Zeno to physically "see" and read text on your screen, you need the Tesseract language data.
 1. Download the `eng.traineddata` file from [Tesseract's GitHub](https://github.com/tesseract-ocr/tessdata_fast/raw/main/eng.traineddata).
 2. Place the `eng.traineddata` file directly into the **root folder** of the project.
 

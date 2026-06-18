@@ -1,73 +1,100 @@
-# Zeno AI — Where Intelligence Meets Interface. 🤖⚡
+# Zeno AI — Powered by Curiosity. Driven by Infinity. 🤖⚡
 
-![Zeno AI Showcase](https://img.shields.io/badge/Status-Active-00ff88?style=for-the-badge) ![Electron](https://img.shields.io/badge/Electron-31.7.7-191970?style=for-the-badge&logo=Electron) ![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=React) ![TypeScript](https://img.shields.io/badge/TypeScript-5.5-3178C6?style=for-the-badge&logo=TypeScript)
+![Zeno AI Showcase](https://img.shields.io/badge/Status-Active-00ff88?style=for-the-badge) ![Electron](https://img.shields.io/badge/Electron-31.7.7-191970?style=for-the-badge&logo=Electron) ![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=React) ![TypeScript](https://img.shields.io/badge/TypeScript-5.5-3178C6?style=for-the-badge&logo=TypeScript) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css)
 
-**Zeno AI** is a cutting-edge, high-performance desktop assistant built to seamlessly bridge the gap between artificial intelligence and your local operating system. It features a stunning, cinematic UX inspired by state-of-the-art sci-fi interfaces and operates securely on your local machine.
+**Zeno AI** is a cutting-edge, high-performance desktop assistant built to seamlessly bridge the gap between artificial intelligence and your local operating system. It features a stunning, cinematic UX inspired by state-of-the-art sci-fi interfaces and operates securely on your local machine. 
+
+With deep OS-level integration, Zeno doesn't just chat—it *acts*. It can control your computer, analyze your screen, manage your files, and execute complex workflows entirely on your behalf.
 
 ---
 
-## 🌟 Key Features
+## 🌟 Key Capabilities & Features
 
-*   **Triple-Core AI Architecture**: Instantly switch between the industry's leading models:
-    *   🧠 **Gemini 2.5 Pro/Flash**: Google's flagship multimodal AI for complex reasoning.
-    *   ⚡ **Groq (Llama 3.3)**: Ultra-fast LPU inference for instantaneous, real-time responses.
-    *   🛡️ **Ollama**: 100% offline, private, local inference.
-*   **Deep OS Integration (30+ Tools)**: IRIS doesn't just chat; it *acts*. It can open/close apps, read/write files, execute shell commands, take OCR screenshots, control system volume, perform deep web research, and manage your notes.
-*   **Cinematic UX & Animations**: A jaw-dropping "Iron Man" style boot sequence, holographic arc-reactor HUDs, living parallax backgrounds, and GSAP/Framer Motion organic breathing animations.
-*   **Flawless Voice Control**: A robust, native `MediaRecorder` microphone pipeline that routes directly to Gemini's multimodal audio API for ultra-accurate, timeout-proof voice commands.
-*   **Long-Term Vector Memory**: Powered by LanceDB and `all-MiniLM-L6-v2` semantic embeddings, IRIS actively remembers facts across sessions.
-*   **Always On Top**: Summon IRIS globally from anywhere using `Ctrl+Shift+Space`.
+### 1. Triple-Core AI Architecture
+Zeno AI supports multiple inference engines, allowing you to instantly switch between the industry's leading models depending on your needs:
+
+| Provider | Supported Models | Best Used For | Speed |
+| :--- | :--- | :--- | :--- |
+| **Gemini (Google)** | `gemini-2.5-pro`, `gemini-2.5-flash` | Deep reasoning, complex coding, multimodal audio | Normal |
+| **Groq (LPU)** | `llama-3.3-70b-versatile`, `mixtral-8x7b` | Lightning-fast responses, real-time natural conversation | Ultra-Fast |
+| **Ollama (Local)** | `llama3.2`, `phi3`, `mistral` | 100% offline, private inference, local document analysis | Hardware Dependent |
+
+### 2. Deep OS Integration (30+ Tools)
+Zeno is equipped with a vast arsenal of system-level tools, turning it into a true autonomous agent.
+
+| Category | Available Tools |
+| :--- | :--- |
+| **App Management** | Open/Close applications, get list of running processes. |
+| **File System** | Read/Write/Delete files, list directories, search files. |
+| **System Control** | Control system volume, move/resize active windows, get battery status. |
+| **Web & Research** | Deep web search (via Tavily), fetch URL contents, read HTML DOM. |
+| **Vision & UI** | Take desktop screenshots, perform OCR (text extraction), click & type via Nut.js. |
+| **Memory** | Save long-term facts, manage persistent notes via LanceDB vector search. |
+
+### 3. Cinematic User Experience
+*   **Sci-Fi Aesthetics**: A jaw-dropping "Iron Man" style boot sequence, holographic arc-reactor HUDs, and living parallax backgrounds.
+*   **Organic Animations**: Liquid-smooth transitions powered by GSAP and Framer Motion.
+*   **Always On Top**: Summon Zeno globally from anywhere on your PC using a simple hotkey shortcut.
+
+### 4. Flawless Voice Control
+A robust, native `MediaRecorder` microphone pipeline routes your voice directly to Gemini's multimodal audio API, providing ultra-accurate, timeout-proof voice commands without traditional speech-to-text latency.
 
 ---
 
 ## 🚀 Quick Start & Installation
 
-For full installation instructions, dependency setup, and API key configuration, please refer to the [SETUP.md](./SETUP.md) guide.
+Getting started with Zeno AI is simple. For detailed installation instructions, dependency setup, and API key configuration, please refer to our comprehensive setup guide.
+
+👉 **[Read the Full Setup & Installation Guide](./SETUP.md)**
 
 ---
 
-## ⌨️ Global Hotkeys
+## ⌨️ Global Hotkeys & Shortcuts
 
-| Shortcut | Action |
-| :--- | :--- |
-| `Ctrl+Shift+Space` | Summon / Hide IRIS globally |
-| `Ctrl+Shift+I` | Toggle Developer Tools |
-| `Enter` | Send command |
-| `↑` / `↓` | Navigate terminal history |
+Maximize your productivity with Zeno's global shortcuts:
+
+| Shortcut | Action | Context |
+| :--- | :--- | :--- |
+| `Ctrl+Shift+Space` | Summon / Hide Zeno | Global (Anywhere in OS) |
+| `Ctrl+Shift+I` | Toggle Developer Tools | Inside Zeno App |
+| `Enter` | Send text command | Command Bar |
+| `↑` / `↓` | Navigate terminal history | Command Bar |
 
 ---
 
 ## 🛠️ Technology Stack
 
-*   **Framework**: Electron 31 + Electron Vite
-*   **Frontend**: React 18 + Framer Motion 11 + GSAP
-*   **Language**: TypeScript 5 (Strict Mode)
-*   **Styling**: Tailwind CSS v4 (Custom UI Tokens)
-*   **State Management**: Zustand 5 + Immer + Persist
-*   **Database**: LanceDB (Vector Search)
-*   **Automation**: `@nut-tree-fork/nut-js` (Mouse/Keyboard), `screenshot-desktop`, `Tesseract.js`
-*   **AI SDKs**: `@google/genai` (Native Gemini Audio), `axios` (Groq/Ollama streaming)
-*   **Build System**: `electron-builder`
+Zeno AI is built using modern, highly-optimized web technologies packaged into a desktop executable.
+
+| Layer | Technologies Used |
+| :--- | :--- |
+| **Framework** | Electron 31 + Electron Vite |
+| **Frontend UI** | React 18, Tailwind CSS v4, Framer Motion 11, GSAP |
+| **Language** | TypeScript 5 (Strict Mode) |
+| **State Management**| Zustand 5 + Immer + Persist |
+| **Vector Database** | LanceDB (with `all-MiniLM-L6-v2` embeddings) |
+| **Automation** | `@nut-tree-fork/nut-js` (Mouse/KB), `screenshot-desktop`, `Tesseract.js` |
+| **AI SDKs** | `@google/genai` (Native Audio), `axios` (Groq/Ollama streaming) |
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ Architecture Overview
 
 ```text
 src/
 ├── main/             ← Electron Main Process (Node.js)
-│   ├── index.ts
+│   ├── index.ts      ← Entry point, window lifecycle
 │   ├── window-manager.ts
-│   ├── handlers/     ← IPC Handlers (OS, Web, AI)
-│   └── services/     ← AI Core, Tool Executor, Memory DB
-├── preload/          ← ContextBridge (window.electron)
+│   ├── handlers/     ← IPC Handlers (OS integrations, Web, AI tools)
+│   └── services/     ← AI Core engine, Tool Executor, Memory DB
+├── preload/          ← ContextBridge (window.electron secure bridge)
 ├── renderer/         ← React UI (Browser Context)
 │   ├── src/
-│   │   ├── components/  ← HUD, Boot Sequence, Particle Field
+│   │   ├── components/  ← HUDs, Boot Sequence, Particle Fields
 │   │   ├── pages/       ← Home, Settings, Memory View
-│   │   └── stores/      ← Zustand State
+│   │   └── stores/      ← Zustand State Management
 │   └── index.html
-└── shared/           ← IPC Types & Configuration
+└── shared/           ← IPC Types & Shared Configuration
 ```
 
 ---
