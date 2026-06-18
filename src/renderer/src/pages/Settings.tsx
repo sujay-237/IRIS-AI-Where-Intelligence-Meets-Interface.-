@@ -381,10 +381,10 @@ export function SettingsPage() {
           </p>
           <div style={{ marginTop: 12, display: 'flex', gap: 10, flexWrap: 'wrap' }}>
             <a
-              href="https://github.com/IRISX-AI/IRIS-AI"
+              href="https://github.com/sujay-237/IRIS-AI-Where-Intelligence-Meets-Interface.-"
               onClick={(e) => {
                 e.preventDefault();
-                window.electron.invoke('open-url', { url: 'https://github.com/IRISX-AI/IRIS-AI' });
+                window.electron.invoke('open-url', { url: 'https://github.com/sujay-237/IRIS-AI-Where-Intelligence-Meets-Interface.-' });
               }}
               style={linkStyle}
             >
