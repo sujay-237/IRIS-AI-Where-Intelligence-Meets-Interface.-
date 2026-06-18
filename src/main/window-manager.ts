@@ -12,6 +12,7 @@ export class WindowManager {
       minHeight: 600,
       frame: false,
       backgroundColor: '#0A0E1A',
+      icon: join(__dirname, '../../resources/icon.png'),
       titleBarStyle: 'hidden',
       titleBarOverlay: {
         color: '#0A0E1A',

@@ -20,13 +20,12 @@ app.on('second-instance', () => {
 });
 
 async function createTray(): Promise<void> {
-  // Use a tiny built-in icon (transparent png 16x16)
-  const icon = nativeImage.createEmpty();
   try {
     const iconPath = join(__dirname, '../../resources/icon.png');
-    tray = new Tray(icon.isEmpty() ? iconPath : icon);
+    const image = nativeImage.createFromPath(iconPath);
+    tray = new Tray(image.isEmpty() ? nativeImage.createEmpty() : image);
   } catch {
-    tray = new Tray(icon);
+    tray = new Tray(nativeImage.createEmpty());
   }
 
   tray.setToolTip('IRIS AI');
