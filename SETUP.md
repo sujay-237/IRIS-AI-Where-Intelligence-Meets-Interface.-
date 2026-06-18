@@ -15,8 +15,8 @@ Before you begin, ensure you have the following installed on your system:
 Clone the repository and install the required dependencies. The initial installation may take a few minutes as it compiles native dependencies for LanceDB and screenshot tools.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/IRIS-AI.git
-cd IRIS-AI
+git clone https://github.com/sujay-237/IRIS-AI-Where-Intelligence-Meets-Interface.-.git
+cd "IRIS-AI-Where-Intelligence-Meets-Interface.-"
 npm install
 ```
 
